@@ -1,0 +1,950 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "Inter", sans-serif;
+  background-color: #f3f4f6;
+  /* background-color: #e2f890; */
+
+  margin: 0;
+  /*  padding-top: 70px; Space for fixed navbar */
+}
+
+.appContainer {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+header {
+  /* width: 100%;
+    height: 100px;
+    border: 2px solid red; */
+}
+
+header img {
+  width: 100%;
+  height: auto;
+  /* object-fit: contain; */
+}
+
+.thankBox {
+  position: relative;
+}
+.thankTopLeft {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100px;
+}
+.thankTopRight {
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 100px;
+  transform: rotate(90deg);
+}
+.thankBottomLeft {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100px;
+  transform: rotate(-90deg);
+}
+
+.thankBottomRight {
+  position: absolute;
+  bottom: 0;
+  right: 0;
+  width: 100px;
+  transform: rotate(180deg);
+}
+
+.thankTitle {
+  color: #b54e22;
+  text-align: center;
+  text-shadow: 3px 5px 5px gray;
+  width: 300px;
+  height: 83px;
+  /* border: 1px solid red; */
+
+  background: url("../Image/goldenBg\ size.png") no-repeat 22px;
+  background-size: 256px;
+  text-align: center;
+  line-height: 88px;
+  margin: 0 auto;
+}
+
+.thankpage {
+  font-size: 20px;
+  line-height: 50px;
+  text-align: justify;
+  /* background: url('./Image/goldenBg.png')  ; */
+}
+
+.text-bold {
+  font-weight: bold;
+}
+
+.navbar {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 1rem;
+  background-color: rgb(33 146 56);
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  position: sticky;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 1000;
+}
+.container {
+  width: 100%;
+  max-width: 1200px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.logo {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #4a4a4a;
+  text-decoration: none;
+}
+.logo span {
+  color: #fff;
+}
+.nav-links {
+  display: flex;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.nav-link {
+  padding: 5px 10px;
+  text-decoration: none;
+  color: #fff;
+  font-weight: 500;
+  transition: color 0.3s ease-in-out;
+}
+.nav-link:hover {
+  color: yellow;
+}
+.menu-toggle {
+  display: none;
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 0.5rem;
+  transition: transform 0.3s ease-in-out;
+}
+.menu-toggle .icon-bar {
+  display: block;
+  width: 25px;
+  height: 3px;
+  background-color: #fff;
+  margin: 5px 0;
+  transition: all 0.3s ease-in-out;
+}
+
+/* Animation for the burger icon */
+.menu-toggle.open .icon-bar:nth-child(1) {
+  transform: rotate(-45deg) translate(-5px, 6px);
+}
+.menu-toggle.open .icon-bar:nth-child(2) {
+  opacity: 0;
+}
+.menu-toggle.open .icon-bar:nth-child(3) {
+  transform: rotate(45deg) translate(-5px, -6px);
+}
+
+.main-content {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 1.5rem;
+  flex-grow: 1;
+}
+.card {
+  background-color: #ffffff;
+  padding: 1.5rem;
+  border-radius: 0.5rem;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+  margin-top: 1.5rem;
+}
+.card h2 {
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: #374151;
+}
+.card > p {
+  color: #6b7280;
+  margin-top: 0.5rem;
+}
+.placeholder {
+  min-height: 150px;
+  background-color: #edeff1;
+  border-radius: 0.5rem;
+  margin-top: 1rem;
+  padding: 1rem;
+}
+
+.bgVideo {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.video-container {
+  width: 100%;
+  height: 400px;
+  overflow: hidden;
+  position: relative;
+}
+
+/* .video-element {
+  width: 100%;
+  
+} */
+
+.parTitle {
+  text-align: center;
+}
+
+.paraticBtn {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  margin: 20px;
+  gap: 15px;
+}
+
+.pBtn {
+  padding: 0.5rem 1rem;
+  background-color: rgb(17, 186, 130);
+  color: #fff;
+  text-decoration: none;
+  text-align: center;
+  border-radius: 10px;
+  box-shadow: 0px 5px 5px gray;
+  transition: all 0.3s ease-in-out;
+}
+
+.pBtn:hover {
+  background-color: rgb(13, 138, 97);
+
+  transform: scale(1.1);
+  transition: all 0.3s ease-in;
+}
+
+.overlay {
+  position: absolute;
+  top: 55px;
+  left: 35%;
+  width: 500px;
+  height: 250px;
+  font-size: 25px;
+
+  text-align: center;
+  /* line-height: 250px; */
+  /* background-color: rgba(249, 253, 0, 0.8); */
+  background-color: rgb(243 245 122 / 54%);
+  /* background-color: #0d1a33; Dark background helps the glow stand out */
+  border-radius: 8px;
+
+  /* box-shadow syntax: x-offset y-offset blur-radius spread-radius color */
+  box-shadow: 
+    /* Main strong glow */ 0 0 20px 5px rgba(0, 150, 255, 0.7),
+    /* Brighter, inner core glow */ 0 0 5px 1px #00ffff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.text {
+  font-weight: bold;
+}
+
+.lesson-title {
+  display: inline-block;
+  width: 150px;
+}
+
+.Fleshyfruits {
+  display: flex;
+  justify-content: center;
+}
+
+.fleshyfruit {
+  width: 150px;
+  height: 80px;
+  border-radius: 10px;
+  overflow: hidden;
+  margin: 10px;
+}
+.fleshyfruit > img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.fruit {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.dryFruit {
+  cursor: pointer;
+}
+
+.dryFruits {
+  display: flex;
+}
+
+.threeDryFruits {
+  display: none;
+}
+
+.fruit > p {
+  width: 450px;
+  margin: 10px;
+  text-align: justify;
+}
+
+.card video {
+  width: 100%;
+  /* margin: 10px; */
+}
+
+.purposelist {
+  margin: 1.5rem;
+}
+
+.purposelist > li {
+  list-style-type: circle;
+}
+
+.types {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+.type3 {
+  width: 270px;
+  height: 194px;
+  border-radius: 15px;
+  background-color: gray;
+  overflow: hidden;
+  margin: 10px;
+}
+
+.pic {
+  width: 100%;
+  height: 146px;
+  background-color: rgb(219, 213, 213);
+  overflow: hidden;
+  object-fit: cover;
+}
+
+.pic img {
+  width: 100%;
+}
+
+.type3 p {
+  background-color: yellow;
+  text-align: center;
+  padding: 10px;
+}
+
+.text-d-none {
+  text-decoration: none;
+}
+
+footer {
+  width: 100%;
+  background: rgb(2, 95, 176);
+  color: #fff;
+  text-align: center;
+  padding: 1rem;
+
+  /* position: fixed;
+  left: 0;
+  bottom: 0;
+  width: 100%; */
+}
+
+footer p {
+  margin-bottom: 10px;
+}
+
+/* တစ်ပွင့်တစ်သီး (Simple Fruit) */
+.classiFruits {
+  display: flex;
+  /* flex-wrap: wrap; */
+  justify-content: center;
+}
+
+.panel {
+  width: 370px;
+  /* padding: 10px; */
+  background-color: #ebe0e0;
+  display: none;
+  overflow: hidden;
+  margin: 10px;
+  border-radius: 15px;
+}
+
+.panel > p {
+  margin: 10px;
+  text-align: justify;
+}
+
+.simpleFruitPanel {
+  max-width: 370px;
+  /* padding: 10px; */
+  background-color: #ebe0e0;
+  /* display: none; */
+  overflow: hidden;
+  margin: 10px;
+  border-radius: 15px;
+}
+
+.simpleFruitPanel > p {
+  margin: 10px;
+  text-align: justify;
+}
+
+.OneSimpleFruit {
+  cursor: pointer;
+}
+
+.simpleFruit {
+  text-align: center;
+  /* background-color: #b4b407; */
+  background-color: #5aad23;
+  padding: 10px;
+}
+
+.TwoSimpleFruit {
+  display: none;
+}
+
+.simpleFruits {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  /* align-items: center; */
+}
+
+.accordion {
+  background-color: yellow;
+  cursor: pointer;
+  padding: 18px;
+  width: 100%;
+  text-align: left;
+  border: none;
+  outline: none;
+  transition: 0.4s;
+}
+
+.active,
+.accordion:hover {
+  background-color: #b4b407;
+}
+
+.logo-toggle {
+  display: none;
+  color: #fff;
+}
+
+/* WireFrame */
+.figmaBox h3 {
+  text-align: center;
+}
+
+.figmaBox > a {
+  margin: 20px auto;
+  width: 300px;
+  display: block;
+}
+
+.wireTitle {
+  text-align: center;
+  margin-bottom: 20px;
+}
+.wirebox {
+  padding: 0.5rem 1rem;
+  background: #60615f;
+  /* background: #71945a; */
+  border-radius: 10px;
+  text-align: center;
+  font-size: 16px;
+  color: #fff;
+  margin-bottom: 20px;
+}
+
+.mainQus {
+  display: flex;
+  justify-content: space-around;
+}
+
+.left {
+  text-align: left;
+}
+.left > h3 {
+  text-align: center;
+}
+.right {
+  text-align: left;
+}
+
+.right > h3 {
+  text-align: center;
+}
+.right ul li {
+  list-style: none;
+}
+
+.wireQus {
+  display: flex;
+  justify-content: space-around;
+}
+
+/* End WireFrame */
+
+/* Design Plan */
+.DesignPlan {
+  overflow-x: auto;
+  margin: 0 auto;
+}
+
+.DesignPlan > h3 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #b54e22;
+  text-shadow: 1px 2px 2px #181818;
+}
+
+.DTable {
+  margin: 0 auto;
+  width: 900px;
+  border-collapse: collapse;
+}
+
+th,
+tr,
+td {
+  /* border: 1px solid black; */
+  padding: 1rem 2rem;
+}
+
+tr:first-child {
+  background-color: #4f46e5;
+  color: #fff;
+}
+
+tr {
+  background: #f3efef;
+}
+
+tr:nth-child(even) {
+  color: #000;
+  background: #e6fad5;
+}
+
+td:first-child {
+  font-size: 18px;
+  font-weight: bold;
+  color: #000;
+}
+
+tr:hover {
+  background: #374151;
+  color: #fff;
+}
+
+tr:first-child:hover {
+  background: #4f46e5;
+}
+
+th {
+  border-bottom: 4px solid #c296e0;
+}
+
+/* End Design Plan */
+
+/* Responsive styles */
+@media screen and (max-width: 1024px) {
+  .nav-link {
+    padding: 5px 5px;
+  }
+
+  .overlay {
+    left: 25%;
+  }
+}
+
+.p-title {
+  text-align: center;
+  margin-bottom: 20px;
+}
+.profile_cards {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px;
+  justify-content: center;
+}
+
+.profile_card {
+  width: 300px;
+  /* background-color: rgb(110, 232, 241); */
+  background: #7ff7cf;
+  box-shadow: 4px 8px 3px 1px rgb(210, 218, 198);
+  border-radius: 20px;
+  overflow: hidden;
+  transition: all 0.3s ease-in;
+}
+
+.profile_card:hover {
+  transform: scale(1.1);
+  transition: all 0.3s ease-in;
+}
+
+.phway {
+  width: 147px !important;
+  height: 154px !important;
+}
+
+#purpose,
+#lessons,
+#teamMember,
+#classiFruits,
+#dryFruits {
+  padding-top: 30px;
+}
+
+.profile_card > .pic {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  margin: 10px auto;
+  border: 2px solid #fff;
+}
+
+.pic > img {
+  width: 100%;
+  height: 129%;
+  object-fit: cover;
+}
+
+hr {
+  width: 200px;
+  margin: 0 auto;
+  border-color: yellow;
+}
+.card-body {
+  margin: 10px;
+  color: #000;
+  text-align: center;
+}
+
+.name {
+  color: #000;
+  margin: 5px;
+}
+
+.icons {
+  margin-top: 15px;
+}
+
+.icon {
+  color: #386dff;
+}
+
+.namee p {
+  margin-bottom: 5px;
+}
+
+/* ref */
+
+.refPage {
+  margin-bottom: 20px;
+}
+
+.refLogo {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+}
+.rlogo {
+  width: 100px;
+  margin: 20px;
+}
+.ref {
+  width: 100%;
+  height: 100px;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 3px 5px 5px gray;
+  margin-bottom: 10px;
+  background: #fff;
+}
+
+.rlogo > p {
+  text-align: center;
+}
+
+.ref > img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.mathQues {
+  max-width: 900px !important;
+  height: 800px !important;
+}
+
+.review {
+  position: relative;
+}
+
+.aa {
+  position: absolute;
+  top: 615px;
+  left: 396px;
+}
+
+.bb {
+  position: absolute;
+  top: 760px;
+  left: 398px;
+}
+
+.cc {
+  position: absolute;
+  top: 1026px;
+  left: 86px;
+}
+
+.dd {
+  position: absolute;
+  top: 1026px;
+  left: 455px;
+}
+
+.ee {
+  position: absolute;
+  top: 1026px;
+  left: 840px;
+}
+
+.ff {
+  position: absolute;
+  top: 1205px;
+  left: 55px;
+}
+
+.gg {
+  position: absolute;
+  top: 1205px;
+  left: 235px;
+}
+
+.hh {
+  position: absolute;
+  top: 1384px;
+  left: 50px;
+}
+
+.gg {
+  position: absolute;
+  top: 1205px;
+  left: 235px;
+}
+
+.ii {
+  position: absolute;
+  top: 1384px;
+  left: 235px;
+}
+
+.jj {
+  position: absolute;
+  top: 1384px;
+  left: 390px;
+}
+
+#topBtn {
+  display: none; /* Hidden by default */
+  position: fixed; /* Fixed/sticky position */
+  bottom: 20px; /* Place the button at the bottom of the page */
+  right: 30px; /* Place the button 30px from the right */
+  z-index: 1000; /* Make sure it does not overlap */
+  border: none; /* Remove borders */
+  outline: none; /* Remove outline */
+  background-color: rgb(8, 199, 196); /* Set a background color */
+  color: white; /* Text color */
+  cursor: pointer; /* Add a mouse pointer on hover */
+  padding: 15px; /* Some padding */
+  border-radius: 10px; /* Rounded corners */
+  font-size: 18px; /* Increase font size */
+}
+
+#topBtn:hover {
+  background-color: #555; /* Add a dark-grey background on hover */
+}
+
+.ctitle {
+  text-align: center;
+}
+
+.cbox {
+  width: 400px;
+  margin: 0 auto;
+}
+
+.mb-3 {
+  margin-bottom: 20px;
+}
+
+.form-label {
+  display: inline-block;
+  width: 200px;
+  height: 40px;
+}
+
+.form-control {
+  display: inline-block;
+  width: 100%;
+  height: 40px;
+  padding: 1rem 1rem;
+  border-radius: 10px;
+}
+
+.ccBtn {
+  display: block;
+  width: 300px;
+  height: 40px;
+  padding: 0.5rem 1rem;
+  background-color: rgb(17, 186, 130);
+  color: #fff;
+  text-align: center;
+  border-radius: 10px;
+  box-shadow: 0px 5px 5px gray;
+  border: 0;
+  cursor: pointer;
+  margin: 0 auto;
+}
+
+.address {
+  display: flex;
+  justify-content: space-around;
+}
+
+.map {
+  width: 500px;
+  /* height: 400px; */
+}
+
+@media (max-width: 768px) {
+  .aa,
+  .bb,
+  .cc,
+  .dd,
+  .ee,
+  .ff,
+  .gg,
+  .hh,
+  .ii,
+  .jj {
+    position: static;
+  }
+
+  #topBtn {
+    right: 0px;
+  }
+  .logo-toggle {
+    display: block;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+  }
+
+  .container {
+    justify-content: space-between;
+  }
+
+  .nav-links {
+    /* Hide menu by default on mobile with a smooth transition */
+    max-height: 0;
+    overflow: hidden;
+    flex-direction: column;
+    width: 100%;
+    text-align: center;
+    color: #000;
+    background-color: #ffffff;
+    position: absolute;
+    top: 80px;
+    right: 0;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    transition: max-height 0.3s ease-in-out;
+  }
+  .nav-link {
+    display: inline-block;
+    width: 100%;
+    padding: 0.5rem;
+    border-bottom: 1px solid #e5e7eb;
+    color: #000;
+  }
+  /* Add spacing between list items on mobile */
+  .nav-links li {
+    margin: 0.5rem; /* Add a small margin below each list item */
+  }
+  /* Show menu when 'active' class is applied */
+  .nav-links.active {
+    max-height: 550px; /* Adjust as needed to fit all links */
+  }
+  .menu-toggle {
+    display: block;
+  }
+
+  .overlay {
+    position: absolute;
+    top: 100px;
+    left: 10%;
+    width: 300px;
+    height: 150px;
+    font-size: 20px;
+    text-align: center;
+    line-height: 35px;
+    /* background-color: rgba(249, 253, 0, 0.8); */
+    border-radius: 8px;
+    box-shadow: 0 0 20px 5px rgba(0, 150, 255, 0.7), 0 0 5px 1px #00ffff;
+  }
+
+  .type3 > p {
+    font-size: 15px;
+  }
+
+  .classiFruits {
+    display: flex;
+    flex-wrap: wrap;
+  }
+
+  .types {
+    padding: 5px;
+  }
+}

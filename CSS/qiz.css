@@ -1,0 +1,317 @@
+ @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap');
+
+ .main-content {
+     display: flex;
+     flex-direction: column;
+     justify-content: center;
+     align-items: center;
+ }
+
+.paraticBtn{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    margin-top: 20px;
+    gap:15px;
+
+}
+
+ .pBtn{
+    padding: 0.5rem 1rem;
+    background-color: rgb(17, 186, 130);
+    color: #fff;
+    text-decoration: none;
+    text-align: center;
+    border-radius: 10px;
+    box-shadow: 0px 5px 5px gray;
+ }
+
+ .shortans{
+    width: 100%;
+    height: 100px;
+    padding: 1rem;
+ }
+
+
+ .hidden {
+     display: none;
+ }
+
+ .text-center {
+     text-align: center;
+ }
+
+ /* Container Card */
+ .container-card {
+     width: 100%;
+     max-width: 600px;
+     /* max-w-lg */
+     background-color: #ffffff;
+     border-radius: 0.75rem;
+     /* rounded-xl */
+     padding: 1.5rem;
+     /* p-6 */
+     box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.1), 0 5px 15px -5px rgba(0, 0, 0, 0.04);
+     transition: all 0.3s;
+ }
+
+ /* Header */
+ .main-header {
+     font-size: 1.875rem;
+     /* text-3xl */
+     font-weight: 700;
+     /* font-bold */
+     color: #4338ca;
+     /* text-indigo-700 */
+     margin-bottom: 1.5rem;
+     /* mb-6 */
+ }
+
+ /* Score & Progress */
+ .progress-score-bar {
+     display: flex;
+     justify-content: space-between;
+     align-items: center;
+     margin-bottom: 1.5rem;
+     /* mb-6 */
+     color: #4b5563;
+     /* text-gray-600 */
+     font-size: 1.125rem;
+     /* text-lg */
+     font-weight: 600;
+     /* font-semibold */
+ }
+
+ /* Question Area */
+ .question-area {
+     background-color: #eef2ff;
+     /* bg-indigo-50 */
+     padding: 1.5rem;
+     /* p-6 */
+     border-radius: 0.5rem;
+     /* rounded-lg */
+     margin-bottom: 2rem;
+     /* mb-8 */
+     min-height: 150px;
+     display: flex;
+     align-items: center;
+     justify-content: center;
+ }
+
+ #question-text {
+     font-size: 1.25rem;
+     /* text-xl */
+     font-weight: 500;
+     /* font-medium */
+     color: #1f2937;
+     /* text-gray-800 */
+ }
+
+ /* Answer Buttons Container */
+ #answer-buttons {
+     display: grid;
+     grid-template-columns: repeat(2, 1fr);
+     gap: 1rem;
+     /* gap-4 */
+ }
+
+ /* Base Button Style */
+ .quiz-btn {
+     font-weight: 700;
+     /* font-bold */
+     padding: 0.75rem 1rem;
+     /* py-3 px-4 */
+     border-radius: 0.5rem;
+     /* rounded-lg */
+     transition: all 0.2s;
+     box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -2px rgba(0, 0, 0, 0.1);
+     color: white;
+     cursor: pointer;
+     border: none;
+ }
+
+ /* Specific Button Colors (Default) */
+ .btn-true {
+     background-color: #10b981;
+     /* bg-green-500 */
+ }
+
+ .btn-true:hover {
+     background-color: #059669;
+     /* hover:bg-green-600 */
+     transform: scale(1.02);
+ }
+
+ .btn-false {
+     background-color: #ef4444;
+     /* bg-red-500 */
+ }
+
+ .btn-false:hover {
+     background-color: #dc2626;
+     /* hover:bg-red-600 */
+     transform: scale(1.02);
+ }
+
+ .quiz-btn:active {
+     transform: scale(0.98);
+ }
+
+ /* Feedback Styling */
+ #feedback-area {
+     margin-top: 1.5rem;
+     /* mt-6 */
+     padding: 1rem;
+     /* p-4 */
+     border-radius: 0.5rem;
+     /* rounded-lg */
+     transition: all 0.3s;
+ }
+
+ .feedback-text {
+     font-weight: 700;
+     /* font-bold */
+     font-size: 1.125rem;
+     /* text-lg */
+     margin-bottom: 0.5rem;
+     /* mb-2 */
+ }
+
+ /* Feedback Status Colors */
+ .correct-feedback {
+     background-color: #d1fae5;
+     /* bg-green-100 */
+     border: 1px solid #34d399;
+     /* border-green-400 */
+     color: #065f46;
+ }
+
+ .incorrect-feedback {
+     background-color: #fee2e2;
+     /* bg-red-100 */
+     border: 1px solid #f87171;
+     /* border-red-400 */
+     color: #991b1b;
+ }
+
+ #explanation-text {
+     font-size: 0.875rem;
+     /* text-sm */
+     color: inherit;
+ }
+
+ /* Next Button */
+ #next-button {
+     margin-top: 1rem;
+     /* mt-4 */
+     width: 100%;
+     background-color: #4f46e5;
+     /* bg-indigo-500 */
+     color: white;
+     font-weight: 700;
+     /* font-bold */
+     padding: 0.5rem 0;
+     /* py-2 */
+     border-radius: 0.5rem;
+     /* rounded-lg */
+     transition: all 0.2s;
+     border: none;
+     cursor: pointer;
+ }
+
+ #next-button:hover {
+     background-color: #4338ca;
+     /* hover:bg-indigo-600 */
+     transform: scale(1.01);
+ }
+
+ /* Result Screen */
+ #result-screen {
+     padding: 2rem;
+     /* p-8 */
+ }
+
+ .result-header {
+     font-size: 1.875rem;
+     /* text-3xl */
+     font-weight: 700;
+     /* font-bold */
+     color: #4338ca;
+     /* text-indigo-700 */
+     margin-bottom: 1rem;
+     /* mb-4 */
+ }
+
+ #final-score {
+     font-size: 3rem;
+     /* text-5xl */
+     font-weight: 800;
+     /* font-extrabold */
+     color: #059669;
+     /* text-green-600 */
+     margin-bottom: 1.5rem;
+     /* mb-6 */
+ }
+
+ /* Restart Button */
+ #restart-button {
+     background-color: #4f46e5;
+     /* bg-indigo-500 */
+     color: white;
+     font-weight: 700;
+     /* font-bold */
+     padding: 0.75rem 1.5rem;
+     /* py-3 px-6 */
+     border-radius: 0.5rem;
+     /* rounded-lg */
+     transition: all 0.2s;
+     box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -4px rgba(0, 0, 0, 0.1);
+     /* shadow-xl */
+     border: none;
+     cursor: pointer;
+ }
+
+ #restart-button:hover {
+     background-color: #4338ca;
+     /* hover:bg-indigo-600 */
+     transform: scale(1.05);
+ }
+
+ /* --- Custom States for JS manipulation --- */
+ .btn-disabled {
+     background-color: #9ca3af !important;
+     /* bg-gray-400 */
+     cursor: not-allowed !important;
+     transform: none !important;
+     pointer-events: none;
+ }
+
+ .btn-correct-highlight {
+     background-color: #047857 !important;
+     /* bg-green-700 */
+ }
+
+ .btn-incorrect-highlight {
+     background-color: #b91c1c !important;
+     /* bg-red-700 */
+ }
+
+
+ /* Media Queries for Responsiveness (md: breakpoint) */
+ @media screen and (max-width: 768px) {
+     .main-header {
+         font-size: 1.5rem;
+         /* text-3xl */
+         text-align: center;
+     }
+
+     .container-card {
+         padding: 2.5rem;
+         /* md:p-10 */
+     }
+
+     #question-text {
+         font-size: 1.5rem;
+         /* md:text-2xl */
+     }
+ }
