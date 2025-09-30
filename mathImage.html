@@ -421,7 +421,7 @@
         const ITEMS_DATA = [
             { id: 'A1', textA: '(က) ဘူးသီးပုံ', matchId: 'B2' },
             { id: 'A2', textA: '(ခ) မြေပဲပုံ', matchId: 'B3' },
-            { id: 'A3', textA: '(ဂ) မှုန်လာဥနီပုံ', matchId: 'B1' },
+            { id: 'A3', textA: '(ဂ) မုန်လာဥနီပုံ', matchId: 'B1' },
         ];
 
         const TARGETS_DATA = [
@@ -587,7 +587,7 @@
 
                 targetElement.innerHTML = `
                     <div style="font-size: 1.25rem; font-weight: 700; margin-bottom: 0.25rem;">${targetElement.dataset.originalText}</div>
-                    <div style="font-size: 1rem; color: #4a5568;">တွဲဖက်မှု: <span class="correct-match-text">${itemTextForDisplay}</span></div>
+                    <div style="font-size: 1rem; color: #4a5568;">တွဲဖက်မှု - <span class="correct-match-text">${itemTextForDisplay}</span></div>
                 `;
                 
                 draggedElement.draggable = false;
@@ -617,7 +617,7 @@
                         </button>
                     </div>
                     <div class="incorrect-match-text">
-                        မှားယွင်းသော တွဲဖက်မှု: ${itemTextForDisplay}
+                        မှားယွင်းသော တွဲဖက်မှု - ${itemTextForDisplay}
                     </div>
                 `;
             }
